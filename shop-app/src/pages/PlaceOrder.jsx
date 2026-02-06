@@ -104,7 +104,7 @@ const PlaceOrder = () => {
           if (responsePaystack.data.success) {
             window.location.replace(responsePaystack.data.authorization_url);
           } else {
-            toast.error("Payment failed");
+            toast.error(responsePaystack.data.message);
           }
 
           break;
